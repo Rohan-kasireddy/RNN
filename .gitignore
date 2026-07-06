@@ -1,0 +1,7 @@
+# Ignore model artifact files and tokenizer
+spam_model.keras
+tokenizer.pickle
+
+# Python cache files
+__pycache__/
+*.py[cod]
